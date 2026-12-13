@@ -1,4 +1,4 @@
-<img src="assets/hero.gif" width="100%" alt="Hi, I'm Russell Aguilar. I'm a UI/UX designer.">
+<img src="assets/banner.png" width="100%" alt="Hi, I'm Russell Aguilar. I'm a UI/UX designer.">
 
 <p align="center">
 <a href="https://russell-aguilar.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-000?style=for-the-badge&logo=vercel&logoColor=fff" alt="Portfolio"></a>
@@ -8,29 +8,31 @@
 <a href="https://instagram.com/klntaglr"><img src="https://img.shields.io/badge/INSTAGRAM-000?style=for-the-badge&logo=instagram&logoColor=fff" alt="Instagram"></a>
 </p>
 
-<h2 align="center">About me</h2>
+<table width="100%">
+<tr><td>
 
-<table>
-<tr>
-<td valign="middle">
+<sub>01 &nbsp;/&nbsp; ABOUT</sub>
 
-**I make things that make me feel.**
+## I make things that make me feel.
+### Now I pass that feeling on.
 
-Because once, someone else's work made me feel the same. Now I create with the hope of passing that feeling on.
+<img align="right" src="assets/side.jpg" width="300" alt="">
 
-I'm a UI/UX designer who also ships what he designs: Figma for the thinking, React for the making.
+Because once, someone else's work made me feel the same. I'm a UI/UX designer who also ships what he designs: Figma for the thinking, React for the making.
 
-&nbsp;&nbsp;**UI/UX Designer** at Enov8tive, Taguig<br>
-&nbsp;&nbsp;**Most Promising New Hire**, Enov8tive (Sep 2026)<br>
-&nbsp;&nbsp;**Best in System Design**, La Consolacion University<br>
-&nbsp;&nbsp;Based in Malolos, Bulacan, Philippines
+**UI/UX Designer** · Enov8tive, Taguig<br>
+**Most Promising New Hire** · Enov8tive, Sep 2026<br>
+**Best in System Design** · La Consolacion University<br>
+**Based in** · Malolos, Bulacan, PH
 
-</td>
-<td width="340" valign="middle"><img src="assets/side.jpg" width="340" alt=""></td>
-</tr>
-</table>
+<br clear="right">
 
-<h2 align="center">Technologies</h2>
+</td></tr>
+<tr><td align="center">
+
+<sub>02 &nbsp;/&nbsp; TECHNOLOGIES</sub>
+
+## Tools I build with
 
 <p align="center">
 <img src="https://img.shields.io/badge/FIGMA-000?style=for-the-badge&logo=figma&logoColor=fff">
@@ -51,10 +53,24 @@ I'm a UI/UX designer who also ships what he designs: Figma for the thinking, Rea
 <img src="https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=fff">
 </p>
 
-<h2 align="center">Statistics</h2>
+
+</td></tr>
+<tr><td align="center">
+
+<sub>03 &nbsp;/&nbsp; STATISTICS</sub>
+
+## The numbers
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=klntaglr&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=a6a6a6&icon_color=ffffff&ring_color=ffffff&border_radius=0" alt="GitHub stats">
-<img height="170" src="https://streak-stats.demolab.com/?user=klntaglr&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=a6a6a6&dates=6b6b6b&border_radius=0" alt="Streak">
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=klntaglr&show_icons=true&icon_color=ffffff&ring_color=ffffff&hide_border=true&bg_color=000000&title_color=ffffff&text_color=a6a6a6&border_radius=0" alt="Stats">
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=klntaglr&layout=compact&langs_count=6&card_width=330&hide_border=true&bg_color=000000&title_color=ffffff&text_color=a6a6a6&border_radius=0" alt="Top languages">
 </p>
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=klntaglr&disable_animations=true&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=a6a6a6&dates=a6a6a6&border_radius=0" alt="Streak">
+</p>
+
+
+</td></tr>
+</table>
+
 <p align="center"><sub>PASSIONATELY CREATING DIGITAL EXPERIENCES THAT LOOK GOOD, FEEL RIGHT, AND WORK FOR PEOPLE.</sub></p>
